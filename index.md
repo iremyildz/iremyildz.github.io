@@ -9,7 +9,7 @@ This page collects the data structures and algorithms I implemented in **C++** i
 
 **Skills:** C++ · Data Structures · Algorithms · Big-O Analysis · Git & GitHub
 
-📫 [GitHub](https://github.com/iremyildz) · [LinkedIn]([https://www.linkedin.com/in/irem-yıldız](https://www.linkedin.com/in/irem-yıldız-593317323?utm_source=share_via&utm_content=profile&utm_medium=member_ios)) · iremyildzcc@gmail.com
+📫 [GitHub](https://github.com/iremyildz) · [LinkedIn]((https://www.linkedin.com/in/irem-yıldız-593317323?utm_source=share_via&utm_content=profile&utm_medium=member_ios)) · iremyildzcc@gmail.com
 
 ---
 
